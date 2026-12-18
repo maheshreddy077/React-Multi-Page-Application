@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.n-container {
+    .nav {
+        border: 2px solid black ;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        justify-content: space-evenly;
+        height: 14vh;
+        background-color: orange;
+
+        a{
+            background-color: black;
+            color:  white;
+            text-decoration: none;
+            width: 100px;
+            text-align: center;
+            padding: 5px;
+            border: 2px solid black;
+            border-radius: 10px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-size: 15px;
+            text-transform: capitalize;
+
+        }
+    }
+}
