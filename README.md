@@ -1,16 +1,65 @@
-# React + Vite
+# React Multi-Page Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+## 📌 About the Project
 
-Currently, two official plugins are available:
+A multi-page interactive web application developed using React.js. This project demonstrates React fundamentals, component-based architecture, API integration, routing, and state management through practical features.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
 
-## React Compiler
+- **Home Page:** Personal introduction and portfolio section.
+- **Digital Clock:** Displays the current time dynamically.
+- **QR Code Generator:** Generates QR codes based on user input.
+- **Products Page:** Fetches and displays products using API integration.
+- **Shopping Cart:** Allows users to add and manage products in their cart.
+- **Cards Page:** Displays information using reusable card components.
+- **Contact Page:** Provides a contact interface.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Technologies Used
 
-## Expanding the Oxlint configuration
+- React.js
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+- Axios
+- React Router DOM
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## 📚 Concepts Implemented
+
+- Functional Components
+- Props and State Management
+- React Hooks (`useState`, `useEffect`, `useRef`, `useContext`)
+- Event Handling
+- API Integration
+- Client-Side Routing
+- Reusable Components
+- Conditional Rendering
+
+## ⚙️ Installation and Setup
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/maheshreddy077/React-Multi-Page-Application.git
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd React-Multi-Page-Application
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL displayed in your terminal.
+
+## 🎯 Learning
